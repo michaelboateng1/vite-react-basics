@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tony Stack",
+      "img": "src/assets/images/wallpaperflare.com_wallpaper (5).jpg"
+    },
+    {
+      "id": "2",
+      "name": "Bruce Burner",
+      "img": "src/assets/images/wallpaperflare.com_wallpaper (8).jpg"
+    },
+    {
+      "id": "3",
+      "name": "Peter Parker",
+      "img": "src/assets/images/wallpaperflare.com_wallpaper (9).jpg"
+    },
+    {
+      "id": "4",
+      "name": "Captain Rogers",
+      "img": "src/assets/images/wallpaperflare.com_wallpaper (4).jpg"
+    },
+    {
+      "id": "5",
+      "name": "War Machine",
+      "img": "src/assets/images/wallpaperflare.com_wallpaper (1).jpg"
+    }
+  ]
+}
