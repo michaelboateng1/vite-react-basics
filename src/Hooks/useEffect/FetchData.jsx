@@ -11,21 +11,36 @@ const FetchData = () => {
     const getData = async () => {
       try {
         const response = await fetch(url);
+
+        if (!response.ok) {
+          setIsError(!isError);
+          throw new Error("Somthing went wrong, please try again");
+        }
         const data = await response.json();
         setUsers(data);
       } catch (error) {
         console.log(error);
+      } finally {
+        setIsLoading(!isLoading);
       }
     };
 
-    getData();
+    setTimeout(() => getData(), 5000);
   }, []);
 
   return (
     <>
-      {users.map((user) => {
-        return <User user={user} />;
-      })}
+      {isLoading && (
+        <div className="container">
+          <h1>Loading...</h1>
+        </div>
+      )}
+      {!isLoading && isError && (
+        <div className="container">
+          <h1>An Error occured, please try again</h1>
+        </div>
+      )}
+      {!isLoading && !isError && <User users={users} />}
     </>
   );
 };
