@@ -11,6 +11,12 @@ import CleanUpFunction from "./Hooks/useEffect/CleanUpFunction";
 // Conditional Rendring;
 import GetData from "./ConditionalRendring/FetchData";
 
+// useReducer
+import PeopleData from "./Hooks/useReducer/FetchData";
+
+// useContext/ContextAPI
+import GetUsers from "./Hooks/useContext/GetUsers";
+
 const App = () => {
   return (
     <>
@@ -21,7 +27,11 @@ const App = () => {
       {/* <Counters /> */}
       {/* <FetchData /> */}
       {/* <CleanUpFunction /> */}
-      <GetData />
+      {/* <GetData /> */}
+
+      {/* <PeopleData /> */}
+
+      <GetUsers />
     </>
   );
 };
