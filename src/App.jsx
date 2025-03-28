@@ -8,6 +8,9 @@ import Counters from "./Hooks/useEffect/Countres";
 import FetchData from "./Hooks/useEffect/FetchData";
 import CleanUpFunction from "./Hooks/useEffect/CleanUpFunction";
 
+// Conditional Rendring;
+import GetData from "./ConditionalRendring/FetchData";
+
 const App = () => {
   return (
     <>
@@ -17,7 +20,8 @@ const App = () => {
 
       {/* <Counters /> */}
       {/* <FetchData /> */}
-      <CleanUpFunction />
+      {/* <CleanUpFunction /> */}
+      <GetData />
     </>
   );
 };

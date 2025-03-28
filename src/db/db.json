@@ -25,5 +25,35 @@
       "name": "War Machine",
       "img": "src/assets/images/wallpaperflare.com_wallpaper (1).jpg"
     }
+  ],
+  "people": [
+    {
+      "id": "1",
+      "name": "Tony Stack"
+    },
+    {
+      "id": "2",
+      "name": "Bruce Burner"
+    },
+    {
+      "id": "3",
+      "name": "Peter Parker"
+    },
+    {
+      "id": "4",
+      "name": "Captain Rogers"
+    },
+    {
+      "id": "5",
+      "name": "War Machine"
+    },
+    {
+      "id": "6",
+      "name": "Black Widow"
+    },
+    {
+      "id": "7",
+      "name": "Clint Button"
+    }
   ]
 }
