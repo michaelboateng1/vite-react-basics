@@ -6,6 +6,7 @@ import ObjectExample from "./Hooks/useState/ObjectExample";
 // useEffect
 import Counters from "./Hooks/useEffect/Countres";
 import FetchData from "./Hooks/useEffect/FetchData";
+import CleanUpFunction from "./Hooks/useEffect/CleanUpFunction";
 
 const App = () => {
   return (
@@ -15,7 +16,8 @@ const App = () => {
       {/* <ObjectExample /> */}
 
       {/* <Counters /> */}
-      <FetchData />
+      {/* <FetchData /> */}
+      <CleanUpFunction />
     </>
   );
 };
